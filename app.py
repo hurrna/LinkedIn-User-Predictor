@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 
 # Loading and Cleaning Dataset
 
-s = pd.read_csv("/Users/hannah9142son/anaconda_projects/db/social_media_usage.csv")
+s = pd.read_csv("social_media_usage.csv")
 
 def clean_sm(x):
     return np.where(x == 1, 1, 0)
